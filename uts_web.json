@@ -1,0 +1,44 @@
+{
+  "info": {
+    "name": "uts_web",
+    "description": "",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "uts",
+      "event": [],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "http://localhost/phpmyadmin/index.php?route=/database/structure&db=utsweb",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "phpmyadmin",
+            "index.php"
+          ],
+          "query": [
+            {
+              "key": "route",
+              "value": "/database/structure"
+            },
+            {
+              "key": "db",
+              "value": "utsweb"
+            }
+          ],
+          "variable": []
+        }
+      }
+    }
+  ],
+  "variable": []
+}
