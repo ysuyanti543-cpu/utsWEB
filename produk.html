@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desa Haurwangi - Produk</title>
+
+  <!-- Font -->
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" 
+    rel="stylesheet" 
+  />
+
+  <!-- Style -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f9f8;
+      color: #2e2e2e;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: #2c7a33;
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 1.8rem;
+      cursor: default;
+      user-select: none;
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-weight: 600;
+      color: #d2f4d2;
+      padding: 5px 10px;
+      border-radius: 6px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    nav a.active,
+    nav a:hover {
+      background-color: #fff;
+      color: #2c7a33;
+      box-shadow: 0 2px 10px rgba(44, 122, 51, 0.3);
+    }
+
+    /* Produk */
+    .products {
+      margin: 60px 0 100px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(44, 122, 51, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(44, 122, 51, 0.15);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      user-select: none;
+    }
+
+    .product-info {
+      padding: 20px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-info h3 {
+      color: #2c7a33;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 1.25rem;
+    }
+
+    .product-info p {
+      flex-grow: 1;
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+      min-height: 54px;
+    }
+
+    .price {
+      font-weight: 700;
+      color: #388e3c;
+      font-size: 1.1rem;
+      margin-bottom: 15px;
+    }
+
+    .btn-buy {
+      background-color: #25D366;
+      color: white;
+      font-weight: 700;
+      padding: 12px;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      user-select: none;
+      border: none;
+    }
+
+    .btn-buy:hover {
+      background-color: #128C7E;
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(18, 140, 126, 0.5);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2c7a33;
+      color: #d2f4d2;
+      text-align: center;
+      padding: 18px 0;
+      font-weight: 500;
+      font-size: 0.9rem;
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.15);
+      user-select: none;
+    }
+
+    @media (max-width: 600px) {
+      .product-image {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container" style="display: flex; align-items: center; justify-content: space-between;">
+      <div style="display: flex; align-items: center;">
+        <img 
+          src="cianjur.png" 
+          alt="Desa Haurwangi" 
+          style="height: 50px; margin-right: 15px; object-fit: contain;" 
+        />
+        <h1>Desa Haurwangi
+        </h1>
+      </div>
+
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="produk.html" class="active">Produk</a>
+        <a href="tentang.html">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container" role="main" aria-label="Daftar produk DesaMart">
+    <h2 style="margin-top: 60px; color: #2c7a33; font-weight: 700; font-size: 2rem; text-align: center;">
+      Produk Unggulan Desa Haurwangi
+    </h2>
+    <p style="text-align: center; max-width: 600px; margin: 10px auto 40px; color: #555;">
+      Temukan berbagai produk lokal berkualitas langsung dari petani dan pengrajin desa.
+    </p>
+
+    <section class="products">
+      <!-- Beras Organik -->
+      <article class="product-card" tabindex="0" aria-label="Produk Beras Organik">
+        <img 
+          src="beras.png" 
+          alt="Beras Organik" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Beras Organik</h3>
+          <p>Beras organik berkualitas tinggi, bebas pestisida, hasil panen langsung dari petani.</p>
+          <div class="price">Rp 35.000 / kg</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Beras%20Organik.%20Lihat%20gambar:%20https://example.com/images/beras-organik.jpg', '_blank')"
+            aria-label="Beli Beras Organik via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+
+      <!-- Kopi Luwak -->
+      <article class="product-card" tabindex="0" aria-label="Produk Kopi Luwak">
+        <img 
+          src="sabun.png" 
+          alt="Sabun Ecoenzyme" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Sabun Ecoenzyme</h3>
+          <p>Kopi spesial dengan aroma khas, diolah dari biji kopi terbaik hasil petani lokal.</p>
+          <div class="price">Rp 150.000 / 250g</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Kopi%20Luwak.%20Lihat%20gambar:%20https://example.com/images/kopi-luwak.jpg', '_blank')"
+            aria-label="Beli Sabun Ecoenzyme via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+
+      <!-- Madu Hutan -->
+      <article class="product-card" tabindex="0" aria-label="Produk Madu Hutan">
+        <img 
+          src="pakan.png" 
+          alt="Pakan Sapi" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Pakan Sapi</h3>
+          <p>Madu asli dari hutan, 100% murni dan tanpa tambahan apapun.</p>
+          <div class="price">Rp 90.000 / botol 350ml</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Madu%20Hutan.%20Lihat%20gambar:%20https://example.com/images/madu-hutan.jpg', '_blank')"
+            aria-label="Beli Pakan Sapi via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+
+      <!-- Kerajinan Anyaman -->
+      <article class="product-card" tabindex="0" aria-label="Produk Kerajinan Anyaman">
+        <img 
+          src="anyaman.png" 
+          alt="Kerajinan Anyaman" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Kerajinan Anyaman</h3>
+          <p>Produk anyaman tangan yang unik dan bernilai seni tinggi dari pengrajin desa.</p>
+          <div class="price">Rp 75.000 / pcs</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Kerajinan%20Anyaman.%20Lihat%20gambar:%20https://example.com/images/kerajinan-anyaman.jpg', '_blank')"
+            aria-label="Beli Kerajinan Anyaman via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+
+      <!-- Batik Tradisional -->
+      <article class="product-card" tabindex="0" aria-label="Produk Batik Tradisional">
+        <img 
+          src="batik.png" 
+          alt="Batik Tradisional" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Batik Tradisional</h3>
+          <p>Kain batik khas desa dengan motif tradisional yang autentik dan bernilai budaya.</p>
+          <div class="price">Rp 120.000 / meter</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Batik%20Tradisional.%20Lihat%20gambar:%20https://example.com/images/batik-tradisional.jpg', '_blank')"
+            aria-label="Beli Batik Tradisional via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+
+      <!-- Kerupuk Ikan -->
+      <article class="product-card" tabindex="0" aria-label="Produk Kerupuk Ikan">
+        <img 
+          src="kerupuk.png" 
+          alt="Kerupuk Ikan" 
+          class="product-image" 
+          loading="lazy" 
+        />
+        <div class="product-info">
+          <h3>Kerupuk Ikan</h3>
+          <p>Camilan renyah khas desa dengan bahan ikan segar pilihan, tanpa pengawet.</p>
+          <div class="price">Rp 25.000 / bungkus</div>
+          <button 
+            class="btn-buy"
+            onclick="window.open('https://wa.me/6282130534328?text=Saya%20ingin%20membeli%20Kerupuk%20Ikan.%20Lihat%20gambar:%20https://example.com/images/kerupuk-ikan.jpg', '_blank')"
+            aria-label="Beli Kerupuk Ikan via WhatsApp"
+          >
+            Beli via WhatsApp
+          </button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Kab Cianjur | Mendukung Produk Unggulan Desa</p>
+    </div>
+  </footer>
+</body>
+</html>

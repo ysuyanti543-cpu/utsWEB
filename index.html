@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Desa Haurwangi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#dfffe2,#b6e6b9,#9cd4a0);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .wrapper {
+      width:420px;
+      background:white;
+      border-radius:18px;
+      padding:35px;
+      box-shadow:0 10px 35px rgba(0,0,0,0.15);
+      animation:fadeIn 0.8s ease;
+    }
+
+    @keyframes fadeIn {
+      from {opacity:0; transform:translateY(20px);}
+      to {opacity:1; transform:translateY(0);}
+    }
+
+    .logo {
+      text-align:center;
+      margin-bottom:15px;
+    }
+
+    .logo img {
+      width:90px;
+      margin-bottom:10px;
+    }
+
+    h2 {
+      text-align:center;
+      color:#266d2d;
+      margin-bottom:5px;
+    }
+
+    p.subtitle {
+      text-align:center;
+      color:#555;
+      margin-bottom:25px;
+    }
+
+    label {
+      font-weight:600;
+      color:#266d2d;
+    }
+
+    input {
+      width:100%;
+      padding:12px;
+      margin-top:5px;
+      margin-bottom:18px;
+      border-radius:10px;
+      border:1px solid #aaa;
+      outline:none;
+      font-size:1rem;
+      transition:.3s;
+    }
+
+    input:focus {
+      border-color:#2e8b35;
+      box-shadow:0 0 6px rgba(46,139,53,0.3);
+    }
+
+    .login-btn {
+      width:100%;
+      padding:12px;
+      background:#2e8b35;
+      color:white;
+      border:none;
+      border-radius:10px;
+      font-size:1.1rem;
+      font-weight:700;
+      cursor:pointer;
+      transition:.3s;
+    }
+
+    .login-btn:hover {
+      background:#246c29;
+      transform:scale(1.04);
+    }
+
+    #error {
+      margin-top:10px;
+      color:red;
+      text-align:center;
+      font-weight:600;
+    }
+
+    /* link daftar akun */
+    .bottom-link {
+      margin-top:20px;
+      text-align:center;
+      font-size:0.9rem;
+    }
+
+    .bottom-link a {
+      color:#266d2d;
+      font-weight:600;
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <div class="logo">
+    <!-- Ganti link src dengan logo yang kamu pilih -->
+    <img src="cianjur.png">
+  </div>
+
+  <h2>Desa Haurwangi</h2>
+  <p class="subtitle">Silakan Login untuk Melanjutkan</p>
+
+  <label>Email</label>
+  <input type="email" id="email" placeholder="Masukkan email...">
+
+  <label>Password</label>
+  <input type="password" id="password" placeholder="Masukkan password...">
+
+  <button class="login-btn" onclick="login()">Login</button>
+
+  <p id="error"></p>
+
+  <div class="bottom-link">
+    Belum punya akun? <a href="registrasi.html">Daftar di sini</a>
+  </div>
+
+</div>
+
+<script>
+  function login() {
+    let email = document.getElementById("email").value;
+    let pass = document.getElementById("password").value;
+    let error = document.getElementById("error");
+
+    // Ambil data user dari localStorage
+    let userData = localStorage.getItem("user");
+
+    if (!userData) {
+      error.innerText = "Belum ada akun terdaftar! Silakan daftar dulu.";
+      return;
+    }
+
+    let user = JSON.parse(userData);
+
+    // Cocokkan email & password
+    if (email === user.email && pass === user.password) {
+      error.innerText = "";
+      alert("Login berhasil!");
+
+      // Pindah ke halaman utama
+      window.location.href = "Halaman.html";
+    } else {
+      error.innerText = "Email atau password salah!";
+    }
+  }
+</script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

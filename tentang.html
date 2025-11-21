@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kab cianjur - Tentang Kami</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Style -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f9f8;
+      color: #2e2e2e;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: #2c7a33;
+      color: white;
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-weight: 700;
+      font-size: 1.8rem;
+      user-select: none;
+    }
+
+    header img {
+      height: 55px;
+      margin-right: 12px;
+      border-radius: 10px;
+      object-fit: contain;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-weight: 600;
+      color: #d2f4d2;
+      padding: 6px 12px;
+      border-radius: 7px;
+      transition: 0.3s ease;
+    }
+
+    nav a.active,
+    nav a:hover {
+      background-color: #fff;
+      color: #2c7a33;
+      box-shadow: 0 2px 10px rgba(255, 255, 255, 0.3);
+    }
+
+    /* Tentang Kami */
+    .about-section {
+      margin: 90px 0 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .about-text {
+      flex: 1 1 55%;
+    }
+
+    .about-text h2 {
+      color: #2c7a33;
+      font-size: 2.3rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      color: #555;
+      margin-bottom: 16px;
+      font-size: 1rem;
+      text-align: justify;
+    }
+
+    .about-image {
+      flex: 1 1 35%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 330px;
+      border-radius: 15px;
+      box-shadow: 0 10px 28px rgba(44, 122, 51, 0.2);
+      object-fit: cover;
+    }
+
+    /* Visi & Misi */
+    .vision-mission {
+      margin: 20px 0 70px;
+    }
+
+    .vision-mission h3 {
+      color: #2c7a33;
+      font-weight: 700;
+      margin-bottom: 12px;
+      font-size: 1.6rem;
+    }
+
+    .vision-mission p,
+    .vision-mission ul {
+      color: #555;
+      font-size: 1rem;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .vision-mission ul {
+      margin-left: 20px;
+      list-style: disc;
+    }
+
+    .vision-mission li {
+      margin-bottom: 8px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2c7a33;
+      color: #d2f4d2;
+      text-align: center;
+      padding: 20px 0;
+      font-weight: 500;
+      font-size: 0.95rem;
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    }
+
+    /* Responsif */
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-text {
+        order: 2;
+      }
+
+      .about-image {
+        order: 1;
+      }
+
+      .about-text h2 {
+        font-size: 1.9rem;
+      }
+
+      .about-image img {
+        max-width: 260px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div style="display: flex; align-items: center;">
+        <img src="cianjur.png" alt="Logo cianjur" />
+        <h1>Fachri Putra Jaya</h1>
+      </div>
+
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html" class="active">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- Tentang Kami -->
+    <section class="about-section">
+      <div class="about-text">
+        <h2>Tentang Fachri Putra Jaya</h2>
+
+        <p>
+          <strong>Fachri Putra Jaya</strong> adalah usaha yang bergerak dalam bidang pengembangan dan pemasaran produk unggulan desa, dengan tujuan untuk meningkatkan kesejahteraan petani dan pengrajin lokal.
+        </p>
+
+        <p>
+          Kami percaya bahwa produk lokal memiliki potensi besar untuk bersaing di pasar nasional maupun internasional. Dengan memanfaatkan teknologi dan pemasaran digital, kami berkomitmen menjadi jembatan antara pelaku usaha desa dan konsumen modern.
+        </p>
+      </div>
+
+      <div class="about-image">
+        <img src="cianjur.png" alt="Tim Fachri Putra Jaya" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- Visi & Misi -->
+    <section class="vision-mission">
+      <h3>Visi</h3>
+      <p>
+        Menjadi pelopor dalam pemberdayaan ekonomi desa melalui pemasaran produk lokal yang berkualitas, berdaya saing, dan berkelanjutan.
+      </p>
+
+      <h3>Misi</h3>
+      <ul>
+        <li>Meningkatkan nilai tambah produk lokal melalui inovasi dan kualitas.</li>
+        <li>Menjalin kemitraan dengan petani dan pengrajin desa secara berkelanjutan.</li>
+        <li>Mendorong penggunaan teknologi digital untuk memperluas jangkauan pasar.</li>
+        <li>Membangun ekosistem ekonomi desa yang mandiri dan sejahtera.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2025 Kab Cianjur | Mendukung Produk Unggulan Desa</p>
+    </div>
+  </footer>
+
+</body>
+</html>
